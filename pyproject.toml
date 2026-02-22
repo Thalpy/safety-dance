@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "claude-sandbox"
+version = "0.1.0"
+description = "Run Claude Code in a sandboxed Docker container with full permissions"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "WhimsyLabs" },
+]
+keywords = ["claude", "anthropic", "ai", "coding", "agent", "docker", "sandbox"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development",
+]
+
+[project.scripts]
+claude-sandbox = "claude_sandbox.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/whimsylabs/claude-sandbox"
+Repository = "https://github.com/whimsylabs/claude-sandbox"
+Issues = "https://github.com/whimsylabs/claude-sandbox/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/claude_sandbox"]
